@@ -182,6 +182,7 @@ pipeline {
     }
     environment {
         SCANNER_HOME = tool 'sonar-scanner'
+        DOCKER_API_VERSION = '1.44'
     }
     stages {
         stage('clean workspace') {
@@ -272,6 +273,7 @@ pipeline{
     }
     environment {
         SCANNER_HOME=tool 'sonar-scanner'
+        DOCKER_API_VERSION = '1.44'
     }
     stages {
         stage('clean workspace'){
